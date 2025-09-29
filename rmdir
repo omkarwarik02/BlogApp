@@ -1,0 +1,2 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      413       1     413       6248  cons0     197609 15:38:30 /usr/bin/ps

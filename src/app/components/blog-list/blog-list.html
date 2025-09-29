@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-6 mt-8">
+  <div *ngFor="let blog of blogs" class="card p-4">
+    <p-panel [header]="blog.title">
+      <!-- Blog content -->
+      <p [innerHTML]="blog.content" class="m-0 mb-4"></p>
+
+      <!-- Button inside the card content -->
+      
+     <div class="flex justify-end gap-3">
+        <p-button label="Edit" (click)="update(blog)"></p-button>
+        <p-button label="Delete" severity="danger" (click)="delete(blog)"></p-button>
+      </div>
+    </p-panel>
+  </div>
+</div>

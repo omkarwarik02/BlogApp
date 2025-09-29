@@ -1,0 +1,39 @@
+cd 
+<div class="container">
+  <p-card [style]="{ width: '25rem', overflow: 'hidden' }">
+    <p-toast></p-toast>
+    <form [formGroup]="registerForm" (ngSubmit)="register()" class="flex flex-col gap-4 w-full sm:w-56">
+
+      <div class="email-field">
+        <input pInputText type="email" id="email" placeholder="Email" formControlName="email"
+               [ngClass]="{'p-invalid': isInvalid('email')}"/>
+        <div class="error-msg" *ngIf="isInvalid('email')">
+          <p-message *ngIf="registerForm.get('email')?.errors?.['required']"
+                     severity="error" size="small" variant="simple">
+            Email is required.
+          </p-message>
+          <p-message *ngIf="registerForm.get('email')?.errors?.['email']"
+                     severity="error" size="small" variant="simple">
+            Please enter a valid email.
+          </p-message>
+        </div>
+      </div>
+
+      <div class="password-field flex flex-col gap-1">
+        <p-password formControlName="password" placeholder="Password" [ngClass]="{'p-invalid': isInvalid('password')}" 
+                    [feedback]="false" autocomplete="off" fluid></p-password>
+        <div class="error-msg" *ngIf="isInvalid('password')">
+          <p-message severity="error" size="small" variant="simple">
+            Password is required.
+          </p-message>
+        </div>
+      </div>
+
+      <div class="flex-container flex gap-2">
+        <button pButton type="submit" severity="secondary"><span pButtonLabel>register</span></button>
+        
+      </div>
+
+    </form>
+  </p-card>
+</div>

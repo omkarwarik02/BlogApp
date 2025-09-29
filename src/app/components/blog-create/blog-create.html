@@ -1,0 +1,35 @@
+<p-toast />
+
+<div class="card">
+    <form [formGroup]="createForm" (ngSubmit)="onSubmit()" class="flex flex-col gap-4">
+
+        <!-- Title Field -->
+         <div class="title-field">
+            <div class="flex flex-col gap-1">
+            <input type="text" formControlName="title" placeholder="Enter title" class="p-inputtext p-component w-full" />
+            @if (isInvalid('title')) {
+                <p-message severity="error" size="small" variant="simple">Title is required.</p-message>
+            }
+        </div></div>
+        
+
+        <!-- Content Field -->
+         <div class="content-field">
+             <div class="flex flex-col gap-1">
+            <p-editor formControlName="content" [style]="{ height: '320px' }"></p-editor>
+            @if (isInvalid('content')) {
+                <p-message severity="error" size="small" variant="simple">Content is required.</p-message>
+            }
+        </div>
+         </div>
+       
+
+        <!-- Submit Button -->
+        <div class="submit-btn">
+            <button pButton severity="secondary" type="submit">
+                <span pButtonLabel>Submit</span>
+            </button>
+        </div>
+
+    </form>
+</div>

@@ -1,0 +1,35 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    height: 100vh;
+    
+}
+.email-field{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+    
+}
+.password-field{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+.error-msg{
+    color: red;
+    font-size: 0.9rem;
+    text-align: left;
+    margin-top: 0.5rem;
+}
+
+.flex-container {
+    display: flex;        /* make children in a row */
+    gap: 10px;            /* space between buttons */
+}
+
+.login-btn,
+.signup-btn {
+    flex: 1;              /* both buttons take equal width */
+}

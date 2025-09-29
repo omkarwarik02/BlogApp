@@ -27,6 +27,7 @@
               }
             ],
             "styles": [
+              "primeicons/primeicons.css",
               "src/styles.scss"
             ]
           },
@@ -81,11 +82,16 @@
               }
             ],
             "styles": [
+              "primeicons/primeicons.css",
+              "node_modules/primeng/resources/themes/arya-dark/theme.css",
               "src/styles.scss"
             ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
